@@ -490,4 +490,5 @@ border:1px solid var(--line);background:var(--card);color:var(--ink);text-decora
 .quote{margin:0;padding:16px 18px;background:var(--card);border:1px solid var(--line);border-radius:12px}
 .quote p{margin:0 0 8px}
 .quote cite{color:var(--mute);font-size:13.5px;font-style:normal}
-
+/* 多了「行情」（2026-12-10）：360 寬也排一行。要放在檔尾——上面 768px 那段的 .nav a 會蓋掉寫在前面的規則 */
+@media(max-width:420px){.nav{gap:0}.nav a{padding:7px 6px}}

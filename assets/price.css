@@ -1,0 +1,52 @@
+/* 行情頁（/price/）專用樣式：只在行情頁載入。
+   ⚠️ 刻意不放進 site_assets/：那裡的檔案會併成全站共用的 ?v= 版本號，改一個字全站 1,900 頁都要重產。
+   這份由 pages_price.py 自己算版本號，改這裡只影響行情頁。色票、字級一律用 site.css 的變數。 */
+.pr-sub{color:var(--mute);font-size:var(--fs-sm);margin:0}
+.pr-kf{grid-template-columns:repeat(3,minmax(0,1fr))}
+.pr-kf b{font-size:var(--fs-body)}
+@media(min-width:600px){.pr-kf b{font-size:var(--fs-lg)}}
+.pr-note{color:var(--mute);font-size:var(--fs-sm);line-height:1.6;margin:10px 0 0}
+.pr-chart{margin:8px 0 0}
+.pr-chart svg{display:block;width:100%;max-width:640px;height:auto}
+.pr-chart text{font-size:11px;fill:var(--mute)}
+.pr-chart .gl{stroke:var(--line);stroke-width:1}
+.pr-chart .ln{fill:none;stroke-width:2.2;stroke-linejoin:round}
+.pr-chart .c1{stroke:var(--g)}
+.pr-chart .c2{stroke:#a3b1a8}
+.pr-chart .d1{fill:var(--g)}
+.pr-chart .d2{fill:#a3b1a8}
+.pr-chart .o{fill:#fff;stroke-width:1.6}
+.pr-legend{display:flex;flex-wrap:wrap;gap:4px 16px;color:var(--mute);font-size:var(--fs-sm);margin:6px 0 0}
+.pr-legend i{display:inline-block;width:16px;height:3px;border-radius:2px;vertical-align:middle;margin-right:6px;background:var(--g)}
+.pr-legend i.c2{background:#a3b1a8}
+details.pr-yt{margin:8px 0 0;font-size:var(--fs-sm)}
+details.pr-yt summary{cursor:pointer;color:var(--g)}
+.pr-yt table{width:100%;border-collapse:collapse;margin:6px 0 0;font-size:var(--fs-sm)}
+.pr-yt th,.pr-yt td{padding:6px 4px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+.pr-yt th:first-child,.pr-yt td:first-child{text-align:left}
+.pr-yt th{color:var(--mute);font-weight:500}
+.pr-rows{list-style:none;margin:8px 0 0;padding:0;border-top:1px solid var(--line)}
+.pr-row{padding:12px 2px;border-bottom:1px solid var(--line)}
+.pr-a{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.pr-a>b{font-size:var(--fs-lg)}
+.pr-u{white-space:nowrap;color:var(--ink2);font-size:var(--fs-sm)}
+.pr-u b{font-size:var(--fs-lg);color:var(--ink)}
+.pr-m{color:var(--mute);font-size:var(--fs-data);line-height:1.6;margin-top:2px}
+.pr-m span{white-space:nowrap}
+.pr-new,.pr-est{font-style:normal;display:inline-block;font-size:var(--fs-xs);line-height:1.5;border-radius:999px;padding:0 8px;margin-left:6px;vertical-align:1px}
+.pr-new{background:var(--g2);color:var(--g);font-weight:700}
+.pr-est{border:1px solid var(--line-strong);color:var(--mute);padding:0 6px}
+.pr-ask{display:block;text-align:center;background:var(--line-green);color:#fff;font-weight:700;font-size:var(--fs-lg);padding:13px 12px;border-radius:10px;text-decoration:none;margin:28px 0 8px}
+.pr-ask:active{transform:translateY(1px)}
+.pr-links{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}
+.pr-dists{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:16px 0 0}
+@media(min-width:700px){.pr-dists{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.pr-dists a{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;color:var(--ink);text-decoration:none;line-height:1.5}
+.pr-dists b{display:block;font-size:var(--fs-lg);color:var(--g)}
+.pr-dists span{display:block;color:var(--mute);font-size:var(--fs-sm)}
+.pr-list{list-style:none;margin:8px 0 0;padding:0;border-top:1px solid var(--line)}
+.pr-list a{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:11px 2px;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none}
+.pr-list b{font-size:var(--fs-body);color:var(--g)}
+.pr-list span{color:var(--mute);font-size:var(--fs-sm);text-align:right;white-space:nowrap}
+@media(hover:hover){.pr-list a:hover,.pr-dists a:hover{background:var(--g-50)}}
+.pr-src{color:var(--mute);font-size:var(--fs-xs);line-height:1.6;margin:24px 0 0}
