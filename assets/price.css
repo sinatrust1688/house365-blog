@@ -50,3 +50,13 @@ details.pr-yt summary{cursor:pointer;color:var(--g)}
 .pr-list span{color:var(--mute);font-size:var(--fs-sm);text-align:right;white-space:nowrap}
 @media(hover:hover){.pr-list a:hover,.pr-dists a:hover{background:var(--g-50)}}
 .pr-src{color:var(--mute);font-size:var(--fs-xs);line-height:1.6;margin:24px 0 0}
+/* 物件頁的行情區塊（2026-12-11，listing_render._band_comp／_deals；有這兩段的物件頁才載入本檔） */
+.pr-same{font-style:normal;display:inline-block;font-size:var(--fs-xs);font-weight:700;line-height:1.5;border-radius:999px;padding:0 8px;margin-left:6px;vertical-align:2px;background:var(--g2);color:var(--g)}
+details.pr-more{margin:0}
+details.pr-more summary{cursor:pointer;color:var(--g);font-size:var(--fs-sm);padding:12px 2px;border-bottom:1px solid var(--line)}
+details.pr-more .pr-rows{margin:0;border-top:0}
+.band .me.l{transform:none}
+.band .me.l i{margin:0}
+.band .me.r{transform:translateX(-100%)}
+.band .me.r i{margin:0 0 0 auto}
+#comps,#comps-deals{scroll-margin-top:72px}
